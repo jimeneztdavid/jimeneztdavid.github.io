@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" class="scroll-pt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="David Jiménez is a Senior Backend Engineer specialized in PHP, Laravel, scalable API architecture, queues, caching, integrations, and database optimization." />
+    <title>David Jiménez | Senior Backend Engineer</title>
+  </head>
+  <body class="font-sans text-slate-100 antialiased">
+    <div class="min-h-screen overflow-hidden bg-[radial-gradient(circle_at_top_left,#243554_0,#111827_34%,#162033_100%)]">
+      <header x-data="portfolioNav" class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-900/72 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8" aria-label="Main navigation">
+          <a href="#top" class="group inline-flex items-center gap-3">
+            <span class="grid size-10 place-items-center rounded-2xl bg-sky-400/15 text-sm font-bold text-sky-200 ring-1 ring-sky-300/20 transition group-hover:bg-sky-400/25">DJ</span>
+            <span class="hidden text-sm font-semibold tracking-wide text-white sm:block">David Jiménez</span>
+          </a>
+
+          <div class="hidden items-center gap-8 text-sm font-medium text-slate-300 md:flex">
+            <a class="transition hover:text-sky-200" href="#about">About</a>
+            <a class="transition hover:text-sky-200" href="#expertise">Expertise</a>
+            <a class="transition hover:text-sky-200" href="#impact">Impact</a>
+            <a class="transition hover:text-sky-200" href="#experience">Experience</a>
+            <a class="transition hover:text-sky-200" href="#contact">Contact</a>
+          </div>
+
+          <a href="/David_Jimenez_Senior_Backend_Engineer_CV.pdf" class="hidden rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition hover:bg-sky-100 md:inline-flex" download>Download CV</a>
+
+          <button type="button" class="rounded-xl border border-white/10 p-2 text-slate-200 md:hidden" @click="open = !open" :aria-expanded="open.toString()" aria-label="Toggle menu">
+            <svg class="size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </nav>
+
+        <div x-cloak x-show="open" x-transition class="border-t border-white/10 bg-slate-900/95 px-6 py-5 md:hidden">
+          <div class="flex flex-col gap-4 text-sm font-medium text-slate-200">
+            <a href="#about" @click="close">About</a>
+            <a href="#expertise" @click="close">Expertise</a>
+            <a href="#impact" @click="close">Impact</a>
+            <a href="#experience" @click="close">Experience</a>
+            <a href="#contact" @click="close">Contact</a>
+            <a href="/David_Jimenez_Senior_Backend_Engineer_CV.pdf" class="mt-2 rounded-full bg-white px-4 py-2 text-center font-semibold text-slate-900" download>Download CV</a>
+          </div>
+        </div>
+      </header>
+
+      <main id="top">
+        <section x-data="parallax" class="relative isolate px-6 pb-24 pt-36 lg:px-8 lg:pb-32 lg:pt-44">
+          <div class="soft-grid absolute inset-0 -z-20 opacity-35"></div>
+          <div class="absolute left-1/2 top-20 -z-10 size-[34rem] -translate-x-1/2 rounded-full bg-sky-400/14 blur-3xl" :style="`transform: translate(-50%, ${y}px)`"></div>
+          <div class="absolute right-0 top-36 -z-10 hidden h-72 w-72 rounded-full bg-cyan-300/10 blur-3xl lg:block" :style="`transform: translateY(${y * 1.4}px)`"></div>
+
+          <div class="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
+            <div>
+              <div class="mb-8 inline-flex items-center gap-3 rounded-full border border-sky-300/20 bg-sky-300/10 px-4 py-2 text-sm font-medium text-sky-100">
+                <span class="size-2 rounded-full bg-emerald-300"></span>
+                Available for backend engineering roles
+              </div>
+
+              <h1 class="max-w-4xl text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">
+                David Jiménez
+                <span class="mt-4 block bg-gradient-to-r from-sky-200 via-cyan-100 to-white bg-clip-text text-3xl text-transparent sm:text-5xl">Senior Backend Engineer</span>
+              </h1>
+
+              <p class="mt-7 max-w-2xl text-xl leading-8 text-slate-300">PHP • Laravel • Scalable API Architecture</p>
+              <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-300">Senior Backend Engineer with 7+ years of experience designing and building scalable, high-performance web platforms using PHP and Laravel.</p>
+
+              <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                <a href="mailto:jimeneztdavid@gmail.com" class="rounded-full bg-sky-300 px-6 py-3 text-center text-sm font-bold text-slate-950 shadow-lg shadow-sky-950/20 transition hover:-translate-y-0.5 hover:bg-sky-200">Contact Me</a>
+                <a href="#experience" class="rounded-full border border-white/15 bg-white/8 px-6 py-3 text-center text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-white/12">View Experience</a>
+                <a href="/David_Jimenez_Senior_Backend_Engineer_CV.pdf" class="rounded-full border border-sky-200/25 px-6 py-3 text-center text-sm font-bold text-sky-100 transition hover:-translate-y-0.5 hover:bg-sky-300/10" download>Download CV</a>
+              </div>
+
+              <div class="mt-10 flex flex-wrap gap-3 text-sm text-slate-300">
+                <a class="rounded-full border border-white/10 bg-white/6 px-4 py-2 transition hover:border-sky-200/40 hover:text-white" href="mailto:jimeneztdavid@gmail.com">jimeneztdavid@gmail.com</a>
+                <a class="rounded-full border border-white/10 bg-white/6 px-4 py-2 transition hover:border-sky-200/40 hover:text-white" href="https://linkedin.com/in/jimeneztdavid" target="_blank" rel="noreferrer">linkedin.com/in/jimeneztdavid</a>
+                <span class="rounded-full border border-white/10 bg-white/6 px-4 py-2">Laravel Certified</span>
+              </div>
+            </div>
+
+            <div class="relative mx-auto w-full max-w-md lg:mr-0">
+              <div class="absolute -left-8 top-12 h-40 w-40 rounded-[2.5rem] bg-sky-300/18 blur-2xl"></div>
+              <div class="absolute -right-6 bottom-8 h-48 w-48 rounded-full bg-cyan-200/12 blur-2xl"></div>
+              <div class="glass-card relative rotate-2 rounded-[2.25rem] p-4 transition duration-500 hover:rotate-0">
+                <div class="overflow-hidden rounded-[1.75rem] bg-slate-800">
+                  <img src="/me-profile.png" alt="David Jiménez" class="h-[30rem] w-full object-cover object-center" />
+                </div>
+                <div class="absolute -bottom-7 -left-7 max-w-56 rounded-3xl border border-white/12 bg-slate-800/95 p-5 shadow-2xl shadow-slate-950/30 backdrop-blur">
+                  <p class="text-sm font-semibold text-white">Backend systems, APIs, queues, caching, and database optimization.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="relative bg-slate-100 px-6 py-24 text-slate-900 section-angle lg:px-8">
+          <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-[0.3em] text-sky-700">About</p>
+              <h2 class="mt-4 text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">Backend engineering for business-critical platforms.</h2>
+            </div>
+            <div class="rounded-[2rem] bg-white p-8 shadow-xl shadow-slate-300/40 ring-1 ring-slate-200 lg:-rotate-1">
+              <p class="text-lg leading-8 text-slate-700">David is a Laravel Certified Senior Backend Engineer with 7+ years of experience designing scalable backend systems, API integrations, asynchronous job processing, and optimized database solutions. He has worked on financial-critical systems, high-concurrency administrative platforms, marketplace systems, automotive platforms, and real estate solutions.</p>
+              <p class="mt-5 text-lg leading-8 text-slate-700">He also participates in technical discovery and consulting, translating business requirements into technical documentation and scalable system designs.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="expertise" class="relative px-6 py-28 lg:px-8">
+          <div class="absolute left-0 top-20 -z-10 h-80 w-80 rounded-full bg-sky-300/10 blur-3xl"></div>
+          <div class="mx-auto max-w-7xl">
+            <div class="max-w-3xl">
+              <p class="text-sm font-bold uppercase tracking-[0.3em] text-sky-200">Technical Expertise</p>
+              <h2 class="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">Focused on Laravel, scalable APIs, and enterprise backend systems.</h2>
+            </div>
+
+            <div class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-5">
+              <article class="glass-card rounded-[2rem] p-6 lg:translate-y-8">
+                <h3 class="text-lg font-semibold text-white">Backend</h3>
+                <ul class="mt-5 space-y-3 text-sm text-slate-300"><li>PHP 8+</li><li>Laravel</li><li>REST APIs</li><li>SOAP</li><li>Queues</li><li>Cron Jobs</li><li>Caching</li></ul>
+              </article>
+              <article class="glass-card rounded-[2rem] p-6">
+                <h3 class="text-lg font-semibold text-white">Databases</h3>
+                <ul class="mt-5 space-y-3 text-sm text-slate-300"><li>MySQL</li><li>PostgreSQL</li><li>SQLite</li><li>Query Optimization</li><li>High-Volume Data</li></ul>
+              </article>
+              <article class="glass-card rounded-[2rem] p-6 lg:translate-y-12">
+                <h3 class="text-lg font-semibold text-white">Integrations</h3>
+                <ul class="mt-5 space-y-3 text-sm text-slate-300"><li>Salesforce</li><li>MuleSoft</li><li>Shopify GraphQL</li><li>PayPal</li><li>SendGrid</li></ul>
+              </article>
+              <article class="glass-card rounded-[2rem] p-6">
+                <h3 class="text-lg font-semibold text-white">Practices</h3>
+                <ul class="mt-5 space-y-3 text-sm text-slate-300"><li>SDLC Ownership</li><li>Requirement Discovery</li><li>Agile/Scrum</li><li>Git</li><li>Technical Documentation</li><li>System Architecture</li></ul>
+              </article>
+              <article class="glass-card rounded-[2rem] p-6 lg:translate-y-8">
+                <h3 class="text-lg font-semibold text-white">AI-assisted Development</h3>
+                <ul class="mt-5 space-y-3 text-sm text-slate-300"><li>GitHub Copilot</li><li>LLM-based coding tools</li></ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="impact" class="bg-slate-200 px-6 py-28 text-slate-900 section-angle-top lg:px-8">
+          <div class="mx-auto max-w-7xl">
+            <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
+              <div>
+                <p class="text-sm font-bold uppercase tracking-[0.3em] text-sky-700">Featured Impact</p>
+                <h2 class="mt-4 text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">Private work, presented by measurable engineering impact.</h2>
+              </div>
+              <p class="text-lg leading-8 text-slate-700">Experience organized by impact areas instead of confidential project names, with focus on backend reliability, scalable workflows, integrations, and platform delivery.</p>
+            </div>
+
+            <div class="mt-14 grid gap-8 lg:grid-cols-6">
+              <article class="rounded-[2rem] bg-white p-7 shadow-xl shadow-slate-300/50 ring-1 ring-slate-200 lg:col-span-3">
+                <h3 class="text-2xl font-semibold text-slate-950">Enterprise Laravel Platforms</h3>
+                <p class="mt-4 text-slate-700">Architected and maintained multiple enterprise-grade Laravel platforms across financial, automotive, and real estate sectors.</p>
+                <ul class="mt-6 grid gap-3 text-sm text-slate-600 sm:grid-cols-2"><li>Scalable Laravel backend systems</li><li>Complex business logic</li><li>High-demand administrative workflows</li><li>Query optimization and caching</li></ul>
+              </article>
+              <article class="rounded-[2rem] bg-slate-900 p-7 text-white shadow-xl shadow-slate-400/40 lg:col-span-3">
+                <h3 class="text-2xl font-semibold">Financial-Critical Processing Systems</h3>
+                <p class="mt-4 text-slate-300">Engineered a queue-based processing system for automated monthly bank statements.</p>
+                <ul class="mt-6 grid gap-3 text-sm text-slate-300 sm:grid-cols-2"><li>Processed 50k+ financial records</li><li>Queue-based backend processing</li><li>Data integrity and reliability</li><li>Automated financial workflows</li></ul>
+              </article>
+              <article class="rounded-[2rem] bg-white p-7 shadow-xl shadow-slate-300/50 ring-1 ring-slate-200 lg:col-span-2">
+                <h3 class="text-xl font-semibold text-slate-950">High-Concurrency Backend Workflows</h3>
+                <p class="mt-4 text-sm leading-6 text-slate-700">Designed backend workflows supporting concurrent provider operations for KIA Mexico.</p>
+                <ul class="mt-5 space-y-2 text-sm text-slate-600"><li>Concurrent operations</li><li>Backend reliability</li><li>Scalable process design</li><li>Enterprise operational support</li></ul>
+              </article>
+              <article class="rounded-[2rem] bg-white p-7 shadow-xl shadow-slate-300/50 ring-1 ring-slate-200 lg:col-span-2">
+                <h3 class="text-xl font-semibold text-slate-950">Marketplace Platform</h3>
+                <p class="mt-4 text-sm leading-6 text-slate-700">Architected and delivered inventory, checkout, category management, and customer support modules.</p>
+                <ul class="mt-5 space-y-2 text-sm text-slate-600"><li>Inventory management</li><li>Checkout workflows</li><li>Category management</li><li>Backend technical leadership</li></ul>
+              </article>
+              <article class="rounded-[2rem] bg-white p-7 shadow-xl shadow-slate-300/50 ring-1 ring-slate-200 lg:col-span-2">
+                <h3 class="text-xl font-semibold text-slate-950">Administrative Platforms</h3>
+                <p class="mt-4 text-sm leading-6 text-slate-700">Developed backend systems for car rental, commerce, content management, and inventory platforms.</p>
+                <ul class="mt-5 space-y-2 text-sm text-slate-600"><li>Billing modules</li><li>Claims and accident handling</li><li>Payment gateway integration</li><li>CMS and inventory modules</li></ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience" class="px-6 py-28 lg:px-8">
+          <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.75fr_1.25fr]">
+            <div>
+              <p class="text-sm font-bold uppercase tracking-[0.3em] text-sky-200">Experience</p>
+              <h2 class="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">Professional timeline.</h2>
+            </div>
+            <div class="timeline-line relative space-y-8 pl-10">
+              <article class="relative glass-card rounded-[2rem] p-7">
+                <span class="absolute -left-10 top-8 size-6 rounded-full border-4 border-slate-900 bg-sky-300"></span>
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"><div><h3 class="text-2xl font-semibold text-white">Senior Backend Engineer</h3><p class="text-sky-100">Dinkbit, México</p></div><p class="text-sm text-slate-400">Nov 2021 – Present</p></div>
+                <ul class="mt-6 grid gap-3 text-sm leading-6 text-slate-300 sm:grid-cols-2"><li>Enterprise-grade Laravel platforms</li><li>Queue-based processing for 50k+ financial records</li><li>High-concurrency backend workflows</li><li>Caching strategies</li><li>Salesforce, MuleSoft, Shopify GraphQL, PayPal, SendGrid</li><li>Technical discovery and architecture documents</li><li>Complex database query optimization</li></ul>
+              </article>
+              <article class="relative rounded-[2rem] border border-white/10 bg-white/6 p-7">
+                <span class="absolute -left-10 top-8 size-6 rounded-full border-4 border-slate-900 bg-slate-400"></span>
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"><div><h3 class="text-xl font-semibold text-white">Lead Web Developer</h3><p class="text-slate-300">Bululu Outlet, USA</p></div><p class="text-sm text-slate-400">Jun 2020 – Jul 2021</p></div>
+                <p class="mt-4 text-sm leading-6 text-slate-300">Architected and delivered a marketplace platform, led backend development, coordinated technical decisions, and built inventory, checkout, category, and customer support modules.</p>
+              </article>
+              <article class="relative rounded-[2rem] border border-white/10 bg-white/6 p-7">
+                <span class="absolute -left-10 top-8 size-6 rounded-full border-4 border-slate-900 bg-slate-400"></span>
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"><div><h3 class="text-xl font-semibold text-white">Backend Developer</h3><p class="text-slate-300">Grupo GG, USA</p></div><p class="text-sm text-slate-400">Aug 2019 – Nov 2019</p></div>
+                <p class="mt-4 text-sm leading-6 text-slate-300">Developed backend systems for a car rental administrative platform, including billing, inventory, claims, and accident handling modules.</p>
+              </article>
+              <article class="relative rounded-[2rem] border border-white/10 bg-white/6 p-7">
+                <span class="absolute -left-10 top-8 size-6 rounded-full border-4 border-slate-900 bg-slate-400"></span>
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"><div><h3 class="text-xl font-semibold text-white">Web Developer</h3><p class="text-slate-300">JBO Solutions, Argentina</p></div><p class="text-sm text-slate-400">Jan 2020 – Mar 2020</p></div>
+                <p class="mt-4 text-sm leading-6 text-slate-300">Developed administrative platforms, integrated Commercegate payment gateway, and built CMS and product inventory modules.</p>
+              </article>
+              <article class="relative rounded-[2rem] border border-white/10 bg-white/6 p-7">
+                <span class="absolute -left-10 top-8 size-6 rounded-full border-4 border-slate-900 bg-slate-400"></span>
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"><div><h3 class="text-xl font-semibold text-white">Software Developer</h3><p class="text-slate-300">VecoTienda, Venezuela</p></div><p class="text-sm text-slate-400">Jun 2018 – Jul 2019</p></div>
+                <p class="mt-4 text-sm leading-6 text-slate-300">Designed and developed RESTful APIs, supported cross-platform mobile applications, and integrated React Native apps with backend services.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-slate-100 px-6 py-24 text-slate-900 section-angle lg:px-8">
+          <div class="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
+            <div class="rounded-[2rem] bg-white p-7 shadow-lg shadow-slate-300/40"><p class="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">Certification</p><h3 class="mt-4 text-xl font-semibold">Laravel Certification</h3><p class="mt-2 text-slate-600">Laravel Certification Program — 2022</p></div>
+            <div class="rounded-[2rem] bg-white p-7 shadow-lg shadow-slate-300/40 md:translate-y-8"><p class="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">Education</p><h3 class="mt-4 text-xl font-semibold">BSc in Informatics Engineering</h3><p class="mt-2 text-slate-600">Universidad Alonso Gamero — 2017–2021</p></div>
+            <div class="rounded-[2rem] bg-white p-7 shadow-lg shadow-slate-300/40"><p class="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">Languages</p><h3 class="mt-4 text-xl font-semibold">English & Spanish</h3><p class="mt-2 text-slate-600">English — Professional Proficiency<br />Spanish — Native</p></div>
+          </div>
+        </section>
+
+        <section id="contact" class="relative px-6 py-28 lg:px-8">
+          <div class="absolute inset-x-0 bottom-0 -z-10 h-72 bg-sky-300/8 blur-3xl"></div>
+          <div class="mx-auto max-w-4xl rounded-[2.5rem] border border-sky-200/20 bg-slate-800/70 p-8 text-center shadow-2xl shadow-slate-950/30 backdrop-blur md:p-12">
+            <p class="text-sm font-bold uppercase tracking-[0.3em] text-sky-200">Contact</p>
+            <h2 class="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">Let’s build scalable backend systems.</h2>
+            <p class="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">I’m available for backend engineering opportunities across the US and LATAM.</p>
+            <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+              <a href="mailto:jimeneztdavid@gmail.com" class="rounded-full bg-sky-300 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-sky-200">Contact Me</a>
+              <a href="/David_Jimenez_Senior_Backend_Engineer_CV.pdf" class="rounded-full border border-white/15 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10" download>Download CV</a>
+            </div>
+            <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm text-slate-300">
+              <a href="mailto:jimeneztdavid@gmail.com" class="hover:text-white">jimeneztdavid@gmail.com</a>
+              <span class="text-slate-500">•</span>
+              <a href="https://linkedin.com/in/jimeneztdavid" target="_blank" rel="noreferrer" class="hover:text-white">linkedin.com/in/jimeneztdavid</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
